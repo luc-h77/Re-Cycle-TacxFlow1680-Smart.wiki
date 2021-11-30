@@ -15,3 +15,5 @@ You need these parts:
 * Breadboard or Soldering Board
 * TACX FLOW 1680 Trainer
 
+![All Parts except the trainer](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/Parts.jpg?raw=true)
+
