@@ -17,3 +17,4 @@ You need these parts:
 
 ![All Parts except the trainer](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/Parts.jpg?raw=true)
 
+![Connect the Breadboard](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/Breadboard.jpg?raw=true)
