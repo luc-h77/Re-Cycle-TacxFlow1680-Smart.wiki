@@ -2,7 +2,7 @@ Welcome to the Re-Cycle-TacxFlow1680-Smart wiki!
 
 Ride your Tacx Flow 1680 as a smart trainer. It's simple to convert and parts will only cost you ~20 Euros.
 
-You need these parts
+You need these parts:
 
 * 1 ESP 32 WROOM module (https://www.ebay.com.au/itm/202939714344)
 * 1 SN74LS14 Hex Schmitt Trigger (https://www.jaycar.com.au/74ls14-hex-schmitt-trigger-ic/p/ZS5014)
