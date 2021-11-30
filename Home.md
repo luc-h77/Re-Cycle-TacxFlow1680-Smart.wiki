@@ -1,6 +1,6 @@
 Welcome to the Re-Cycle-TacxFlow1680-Smart wiki!
 
-Ride your Tacx Flow 1680 as a smart trainer. It's simple to convert and parts will only cost you ~20 Euros.
+Ride your Tacx Flow 1680 as a smart trainer. It's simple to convert and parts will only cost you ~$20 .
 
 You need these parts:
 
@@ -10,6 +10,6 @@ You need these parts:
 * 1 Resistor 1.1K: https://www.jaycar.com.au/1-1k-ohm-0-5-watt-metal-film-resistors-pack-of-8/p/RR0573
 * 1 Resistor 150: https://www.jaycar.com.au/150-ohm-0-5-watt-metal-film-resistors-pack-of-8/p/RR0552
 * 2 Resistors 220: https://www.jaycar.com.au/220-ohm-1-watt-carbon-film-resistors-pack-of-2/p/RR2558
-* 1 RJ12 Socket
+* 1 RJ12 Socket (https://www.aliexpress.com/item/32872180776.html or https://www.jaycar.com.au/rj12-socket-6p6c-keystone-jack-white/p/YN8027)
 * Some jumper wires
 * Breadboard or Soldering Board
