@@ -7,6 +7,6 @@ Start Zwift, BKOOL or RGT and pair- those are the programs I've tested. Rouvy do
 ![Zwift Pairing](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/ZwiftPairing.png?raw=true)
 
 Once paired, the green LED will turn on.
-
+![Zwift Paired](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/ZwiftPaired.png?raw=true)
 
 Now start your free ride or erg-mode ride, both are supported. In free ride the resistance will follow the grade of the course, in erg-mode it will get you into your target watts. You can also use an bike power meter, it will work for free ride and erg mode, and in erg-mode power will be adjusted according to your power meter.
