@@ -27,3 +27,5 @@ Now connect the jumper wires on the breadboard and connect the ESP32 and RJ12 so
 ![Cabling](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/Cabling.PNG?raw=true)
 
 Watch out for the 1N4001 Diode - it has a direction!
+
+Last step -  upload the code in the Arduino IDE to your ESP32 module.
