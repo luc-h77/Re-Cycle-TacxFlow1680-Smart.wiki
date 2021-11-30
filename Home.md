@@ -14,3 +14,4 @@ You need these parts:
 * Some jumper wires
 * Breadboard or Soldering Board
 * TACX FLOW 1680 Trainer
+
