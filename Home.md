@@ -4,7 +4,7 @@ Ride your Tacx Flow 1680 as a smart trainer. It's simple to convert and parts wi
 
 You need these parts:
 
-* 1 ESP 32 WROOM module (https://www.ebay.com.au/itm/202939714344)
+* 1 ESP 32 WROOM or WROVER module (WROOM is sufficient) (https://www.ebay.com.au/itm/202939714344)
 * 1 SN74LS14 Hex Schmitt Trigger (https://www.jaycar.com.au/74ls14-hex-schmitt-trigger-ic/p/ZS5014)
 * 1 Diode 1N4001 (https://www.ebay.com.au/itm/324232568897?var=513301644952)
 * 1 Resistor 1.1K (https://www.jaycar.com.au/1-1k-ohm-0-5-watt-metal-film-resistors-pack-of-8/p/RR0573)
