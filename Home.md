@@ -1,6 +1,6 @@
 Welcome to the Re-Cycle-TacxFlow1680-Smart wiki!
 
-Ride your Tacx Flow 1680 as a smart trainer. It's simple to convert and parts will only cost you $20-$30 AUD.
+Ride your Tacx Flow 1680 as a smart trainer. It's simple to convert and parts will only cost you $20-$30 AUD. If you're experienced in electronics you'll get it up and running in an hour. If you're a starter follow my instructions, I'm trying to explain it as simple as possible.
 
 You need these parts:
 
