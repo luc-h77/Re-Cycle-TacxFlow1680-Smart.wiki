@@ -15,11 +15,13 @@ You need these parts:
 * 1 Green LED: https://www.jaycar.com.au/green-5mm-led-80mcd-round-diffused/p/ZD0170
 * Some jumper wires
 * Breadboard or Soldering Board
-* TACX FLOW 1680 Trainer
+* TACX FLOW 1680 Trainer (the orange one)
 
 ![All Parts except the trainer](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/Parts.jpg?raw=true)
 
 ![Connect the Breadboard](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/Breadboard.jpg?raw=true)
+
+![Tacx Flow 1680](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/TacxFlow1680.PNG?raw=true)
 
 Now connect the jumper wires on the breadboard and connect the ESP32 and RJ12 socket as outlined here (pic below): https://easyeda.com/editor?from=oshwlab#id=2c62fa25592e45c08508c0894b94b02e
 
