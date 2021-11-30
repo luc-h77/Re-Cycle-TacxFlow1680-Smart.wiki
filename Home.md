@@ -10,7 +10,7 @@ You need these parts:
 * 1 Resistor 1.1K: https://www.jaycar.com.au/1-1k-ohm-0-5-watt-metal-film-resistors-pack-of-8/p/RR0573
 * 1 Resistor 150: https://www.jaycar.com.au/150-ohm-0-5-watt-metal-film-resistors-pack-of-8/p/RR0552
 * 2 Resistors 220: https://www.jaycar.com.au/220-ohm-1-watt-carbon-film-resistors-pack-of-2/p/RR2558
-* 1 RJ12 Socket: https://www.aliexpress.com/item/32872180776.html or https://www.jaycar.com.au/rj12-socket-6p6c-keystone-jack-white/p/YN8027
+* 1 RJ12 6P6C Socket: https://www.aliexpress.com/item/32872180776.html or https://www.jaycar.com.au/rj12-socket-6p6c-keystone-jack-white/p/YN8027
 * 1 Red LED: https://www.jaycar.com.au/red-5mm-led-8mcd-round-diffused/p/ZD0150
 * 1 Green LED: https://www.jaycar.com.au/green-5mm-led-80mcd-round-diffused/p/ZD0170
 * Some jumper wires
@@ -20,3 +20,6 @@ You need these parts:
 ![All Parts except the trainer](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/Parts.jpg?raw=true)
 
 ![Connect the Breadboard](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/Breadboard.jpg?raw=true)
+
+Now connect the jumper wires on the breadboard and connect the ESP32 and RJ12 socket as outlined here (pic below): https://easyeda.com/editor?from=oshwlab#id=2c62fa25592e45c08508c0894b94b02e
+
