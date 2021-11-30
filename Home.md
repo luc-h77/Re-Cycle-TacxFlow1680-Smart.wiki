@@ -25,3 +25,5 @@ You need these parts:
 
 Now connect the jumper wires on the breadboard and connect the ESP32 and RJ12 socket as outlined here (pic below): https://easyeda.com/editor?from=oshwlab#id=2c62fa25592e45c08508c0894b94b02e
 ![Cabling](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/Cabling.PNG?raw=true)
+
+Watch out for the 1N4001 Diode - it has a direction!
