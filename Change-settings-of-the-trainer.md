@@ -13,4 +13,5 @@ Both modes provide all the features, however when using the access point mode yo
 To connect initially you have to use the access point mode. Start your ESP32 and connect your laptop or phone to the ESP32's wifi:
 ![](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/IMG_2891.PNG)
 
+![IMG_2893](https://user-images.githubusercontent.com/73771885/177221518-ee62626c-76ac-402a-9ed6-cbf2d340f027.PNG)
 
