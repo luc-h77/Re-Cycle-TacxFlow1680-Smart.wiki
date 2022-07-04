@@ -28,6 +28,6 @@ Now connect the jumper wires on the breadboard and connect the ESP32 and RJ12 so
 The 1N4001 Diode has a direction, make sure to insert it correctly.
 
 A version soldered onto a breadboard, led's and button still to be added.
-
+![Soldered on breadboard](https://github.com/luc-h77/Re-Cycle-TacxFlow1680-Smart/blob/main/ESP%20Soldered.JPG)
 
 Last step -  upload the code in the Arduino IDE to your ESP32 module.
