@@ -15,9 +15,9 @@ To connect initially you have to use the access point mode. Start your ESP32 and
 <img width="293" alt="IMG_2891" src="https://user-images.githubusercontent.com/73771885/177341557-0b5c1686-4465-4569-ac97-f819bab71210.PNG" border="1">
 </kbd>
 Next, enter the IP Address 192.168.4.1, you'll see this screen:
-
+<kbd>
 <img width="293" alt="IMG_2888" src="https://user-images.githubusercontent.com/73771885/177341949-7ddcdcad-9a9b-4c22-8e78-2c7a413ea2b3.PNG" border="1">
-
+</kbd>
 Being directly connected to the ESP32 access point, you can already use all the features. However it will be more comfortable if your ESP32 is connected to your home wifi. To do this, navigate to tab "Connect WIFI" and enter Wifi name an password and save the credentials:
 
 <img width="293" alt="IMG_2887" src="https://user-images.githubusercontent.com/73771885/177342672-0048bea7-2aaf-473c-b7c9-2ca4afb64823.PNG" border="1">
