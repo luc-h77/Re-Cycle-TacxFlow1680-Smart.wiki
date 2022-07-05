@@ -1,4 +1,4 @@
-The trainer can be controlled by a web application, through the phone or a browser. The menu provides the following features:
+The trainer can be controlled through a web application on the ESP32, you can use a phone or a PC to connect to it. The menu provides the following features:
  - Adjust the power measurement
  - Check the current connectivity and measured values
  - Perform a spindown, similar to pushing the spindown button
