@@ -12,7 +12,7 @@ Both modes provide all the features, however when using the access point mode yo
 
 To connect initially you have to use the access point mode. Start your ESP32 and connect your laptop or phone to the ESP32's wifi:
 
-<img width="293" alt="IMG_2891" src="https://user-images.githubusercontent.com/73771885/177341557-0b5c1686-4465-4569-ac97-f819bab71210.PNG">
+<img width="293" alt="IMG_2891" src="https://user-images.githubusercontent.com/73771885/177341557-0b5c1686-4465-4569-ac97-f819bab71210.PNG" border="1">
 
 Next, enter the IP Address 192.168.4.1, you'll see this screen:
 
