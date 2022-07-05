@@ -11,9 +11,9 @@ The ESP32 will work as a wifi access point and as a wifi device at the same time
 Both modes provide all the features, however when using the access point mode you always have to connect your laptop or phone to the ESP32's wifi. If your ESP32 is connected to your home network, you can remain connected to your home network and still access all features of your trainer.
 
 To connect initially you have to use the access point mode. Start your ESP32 and connect your laptop or phone to the ESP32's wifi:
-
+<kbd>
 <img width="293" alt="IMG_2891" src="https://user-images.githubusercontent.com/73771885/177341557-0b5c1686-4465-4569-ac97-f819bab71210.PNG" border="1">
-
+</kbd>
 Next, enter the IP Address 192.168.4.1, you'll see this screen:
 
 <img width="293" alt="IMG_2888" src="https://user-images.githubusercontent.com/73771885/177341949-7ddcdcad-9a9b-4c22-8e78-2c7a413ea2b3.PNG" border="1">
