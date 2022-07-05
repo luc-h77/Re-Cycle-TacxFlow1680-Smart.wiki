@@ -1,3 +1,4 @@
+### Features of the trainer
 The trainer can be controlled through a web application on the ESP32, you can use a phone or a PC to connect to it. The menu provides the following features:
  - Adjust the power measurement
  - Check the current connectivity and measured values
@@ -6,7 +7,7 @@ The trainer can be controlled through a web application on the ESP32, you can us
  - Set the trainer resistance manually when not connected to Zwift
  - Set the watts to ride in erg mode when not connected to Zwift
 
-1) Connect to your ESP32 device
+### Connect to your ESP32 device
 The ESP32 will work as a wifi access point and as a wifi device at the same time.
 Both modes provide all the features, however when using the access point mode you always have to connect your laptop or phone to the ESP32's wifi. If your ESP32 is connected to your home network, you can remain connected to your home network and still access all features of your trainer.
 
