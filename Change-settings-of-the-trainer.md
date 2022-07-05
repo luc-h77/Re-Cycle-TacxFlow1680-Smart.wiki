@@ -16,19 +16,19 @@ To connect initially you have to use the access point mode. Start your ESP32 and
 
 Next, enter the IP Address 192.168.4.1, you'll see this screen:
 
-<img width="293" alt="IMG_2888" src="https://user-images.githubusercontent.com/73771885/177341949-7ddcdcad-9a9b-4c22-8e78-2c7a413ea2b3.PNG">
+<img width="293" alt="IMG_2888" src="https://user-images.githubusercontent.com/73771885/177341949-7ddcdcad-9a9b-4c22-8e78-2c7a413ea2b3.PNG" border="1">
 
 Being directly connected to the ESP32 access point, you can already use all the features. However it will be more comfortable if your ESP32 is connected to your home wifi. To do this, navigate to tab "Connect WIFI" and enter Wifi name an password and save the credentials:
 
-<img width="293" alt="IMG_2887" src="https://user-images.githubusercontent.com/73771885/177342672-0048bea7-2aaf-473c-b7c9-2ca4afb64823.PNG">
+<img width="293" alt="IMG_2887" src="https://user-images.githubusercontent.com/73771885/177342672-0048bea7-2aaf-473c-b7c9-2ca4afb64823.PNG" border="1">
 
 Now your ESP32 will reboot and you will temporarily lose the connection. After a few seconds, connect once again to the ESP32 access point and navigate to "Connect WIFI". If the credentials of your home wifi are correct and the ESP32 was in range of the wifi, it should be connected and display an IP address. This is the IP address of your ESP32 in your home wifi.
 
-<img width="293" alt="IMG_2894" src="https://user-images.githubusercontent.com/73771885/177343000-73d2275f-52c7-4d8c-ade3-8de1b768adf5.PNG">
+<img width="293" alt="IMG_2894" src="https://user-images.githubusercontent.com/73771885/177343000-73d2275f-52c7-4d8c-ade3-8de1b768adf5.PNG" border="1">
 
 Now connect your phone or laptop to your home wifi and click on this IP address - your ESP32 is now accessible through this IP address. The IP address typically doesn't change, you can bookmark it.
 
-<img width="293" alt="IMG_2896" src="https://user-images.githubusercontent.com/73771885/177343464-1d336650-592c-461a-bb93-d572c736d14c.PNG">
+<img width="293" alt="IMG_2896" src="https://user-images.githubusercontent.com/73771885/177343464-1d336650-592c-461a-bb93-d572c736d14c.PNG" border="1">
 
 
 
